@@ -6,4 +6,5 @@ build/
 dist/
 .vscode/
 .env
+*.lnk
 "@ | Set-Content -Path .gitignore -Encoding UTF8
